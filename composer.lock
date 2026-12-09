@@ -9677,7 +9677,7 @@
         },
         {
             "name": "flarum/testing",
-            "version": "v2.1.0-beta.3",
+            "version": "v2.1.0-beta.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/testing.git",
@@ -9724,7 +9724,7 @@
                 "forum"
             ],
             "support": {
-                "source": "https://github.com/flarum/testing/tree/v2.1.0-beta.3"
+                "source": "https://github.com/flarum/testing/tree/v2.1.0-beta.4"
             },
             "funding": [
                 {
@@ -10829,16 +10829,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "12.5.47",
+            "version": "12.5.48",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "d3418c200210c3c9a5e8a5b68b7e6e601d1f21d3"
+                "reference": "6f479ab46541b693771345c3ffeebf9292dae37a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/d3418c200210c3c9a5e8a5b68b7e6e601d1f21d3",
-                "reference": "d3418c200210c3c9a5e8a5b68b7e6e601d1f21d3",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/6f479ab46541b693771345c3ffeebf9292dae37a",
+                "reference": "6f479ab46541b693771345c3ffeebf9292dae37a",
                 "shasum": ""
             },
             "require": {
@@ -10907,7 +10907,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.47"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.48"
             },
             "funding": [
                 {
@@ -10915,7 +10915,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-04T09:21:11+00:00"
+            "time": "2026-12-08T13:04:50+00:00"
         },
         {
             "name": "sebastian/cli-parser",
