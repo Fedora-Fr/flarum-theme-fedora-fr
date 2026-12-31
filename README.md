@@ -1,8 +1,8 @@
 # flarum-theme-fedora-fr
 
-[![DevOps](https://github.com/Fedora-Fr/flarum-theme-fedora-fr/actions/workflows/devops.yml/badge.svg)](https://github.com/Fedora-Fr/flarum-theme-fedora-fr/actions/workflows/devops.yml)
+[![DevOps](https://github.com/Fedora-fr/flarum-theme-fedora-fr/actions/workflows/devops.yml/badge.svg)](https://github.com/Fedora-fr/flarum-theme-fedora-fr/actions/workflows/devops.yml)
 
-Flarum theme of Fedora-Fr.
+Flarum theme of Fedora-fr.
 
 ## Build
 

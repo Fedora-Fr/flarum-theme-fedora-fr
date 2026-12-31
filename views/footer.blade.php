@@ -2,12 +2,12 @@
   <div class="container">
     <div class="grid4">
       <div>
-        <h2>Fedora-Fr</h2>
+        <h2>Fedora-fr</h2>
         <ul>
-          <li><a href="https://www.fedora-fr.org/a-propos-de-fedora-fr" title="À propos du site Fedora-Fr et des équipes">À propos</a></li>
+          <li><a href="https://www.fedora-fr.org/a-propos-de-fedora-fr" title="À propos du site Fedora-fr et des équipes">À propos</a></li>
           <li><a href="https://www.fedora-fr.org/museum-de-fedora/" title="Les anciennes versions de Fedora à travers les ages…">Muséum de Fedora</a></li>
-          <li><a href="https://www.fedora-fr.org/politique-de-confidentialite" title="Politique de confidentialité sur les sites de Fedora-Fr">Politique de confidentialité</a></li>
-          <li><a href="https://stats.fedora-fr.org" title="Statistiques de fréquentation de Fedora-Fr">Statistiques</a></li>
+          <li><a href="https://www.fedora-fr.org/politique-de-confidentialite" title="Politique de confidentialité sur les sites de Fedora-fr">Politique de confidentialité</a></li>
+          <li><a href="https://stats.fedora-fr.org" title="Statistiques de fréquentation de Fedora-fr">Statistiques</a></li>
         </ul>
       </div>
       <div>
@@ -21,23 +21,23 @@
         <h2>Support</h2>
         <ul>
           <li><a href="https://www.fedora-fr.org/conditions-d-utilisation/" title="Conditions d’utilisation">Conditions d'Utilisation</a></li>
-          <li><a href="https://doc.fedora-fr.org" title="Documentation wiki de Fedora-Fr, la communauté francophone Fedora">Documentation</a></li>
-          <li><a href="https://forums.fedora-fr.org" title="Forums de Fedora-Fr, la communauté francophone Fedora">Forums</a> (<a href="https://www.fedora-fr.org/faq-du-forum/" title="FAQ du forum">FAQ</a>)</li>
+          <li><a href="https://doc.fedora-fr.org" title="Documentation wiki de Fedora-fr, la communauté francophone Fedora">Documentation</a></li>
+          <li><a href="https://forums.fedora-fr.org" title="Forums de Fedora-fr, la communauté francophone Fedora">Forums</a> (<a href="https://www.fedora-fr.org/faq-du-forum/" title="FAQ du forum">FAQ</a>)</li>
           <li><a href="https://www.fedora-fr.org/messagerie-instantanee" title="Support et communauté via messagerie instantanée">Messageries instantanées</a></li>
         </ul>
       </div>
       <div>
         <ul>
-          <li class="social"><a title="Flux RSS des actualités de Fedora-Fr" class="fas fa-rss-square" href="https://www.fedora-fr.org/flux-rss-de-fedora-fr/"><span>Flux RSS des actualités de Fedora-Fr</span></a></li>
-          <li class="social"><a title="Fedora-Fr sur Bluesky" class="fab fa-square-bluesky" href="https://bsky.app/profile/fedora-fr.org"><span>Fedora-Fr sur Bluesky</span></a></li>
-          <li class="social"><a title="Fan page Facebook de Fedora-Fr" class="fab fa-facebook-square" href="https://www.facebook.com/fedorafr"><span>Fan page Facebook</span></a></li>
-          <li class="social"><a title="Fedora-Fr sur Mastodon" class="fab fa-mastodon" href="https://framapiaf.org/@fedora_fr"><span>Fedora-Fr sur Mastodon</span></a></li>
+          <li class="social"><a title="Flux RSS des actualités de Fedora-fr" class="fas fa-rss-square" href="https://www.fedora-fr.org/flux-rss-de-fedora-fr/"><span>Flux RSS des actualités de Fedora-fr</span></a></li>
+          <li class="social"><a title="Fedora-fr sur Bluesky" class="fab fa-square-bluesky" href="https://bsky.app/profile/fedora-fr.org"><span>Fedora-fr sur Bluesky</span></a></li>
+          <li class="social"><a title="Fan page Facebook de Fedora-fr" class="fab fa-facebook-square" href="https://www.facebook.com/fedorafr"><span>Fan page Facebook</span></a></li>
+          <li class="social"><a title="Fedora-fr sur Mastodon" class="fab fa-mastodon" href="https://framapiaf.org/@fedora_fr"><span>Fedora-fr sur Mastodon</span></a></li>
         </ul>
       </div>
     </div>
 
     <div class="partnership">
-      <p><a href="https://www.scaleway.com/fr/" title="Créer, déployer et scaler vos applications avec l'écosystème cloud le plus complet d'Europe."><img src="https://common.fedora-fr.org/v6/scaleway-white.svg" height="70" wilih="147"></a>Fedora-Fr est hébergé gracieusement sur une instance <a href="https://www.scaleway.com/fr/" title="Créer, déployer et scaler vos applications avec l'écosystème cloud le plus complet d'Europe.">Scaleway</a>.</p>
+      <p><a href="https://www.scaleway.com/fr/" title="Créer, déployer et scaler vos applications avec l'écosystème cloud le plus complet d'Europe."><img src="https://common.fedora-fr.org/v6/scaleway-white.svg" height="70" wilih="147"></a>Fedora-fr est hébergé gracieusement sur une instance <a href="https://www.scaleway.com/fr/" title="Créer, déployer et scaler vos applications avec l'écosystème cloud le plus complet d'Europe.">Scaleway</a>.</p>
     </div>
   </div>
 </footer>

@@ -1,6 +1,6 @@
 {
     "name": "fedora-fr/flarum-theme",
-    "description": "Fedora-Fr theme",
+    "description": "Fedora-fr theme",
     "keywords": [
         "flarum"
     ],
@@ -29,7 +29,7 @@
     },
     "extra": {
         "flarum-extension": {
-            "title": "Fedora-Fr theme",
+            "title": "Fedora-fr theme",
             "category": "theme",
             "icon": {
                 "name": "fab fa-fedora",
