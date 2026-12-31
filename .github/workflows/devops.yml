@@ -10,7 +10,7 @@ jobs:
     name: Test PHP
     strategy:
       matrix:
-        php-version: [ 8.4, 8.5 ]
+        php-version: [ 8.5, 8.6 ]
     steps:
     - name: Git checkout
       uses: actions/checkout@v6
@@ -42,7 +42,7 @@ jobs:
     name: Test JavaScript
     strategy:
       matrix:
-        node-version: [22, 24, 26]
+        node-version: [24, 26]
     steps:
     - name: Git checkout
       uses: actions/checkout@v6
@@ -55,7 +55,7 @@ jobs:
         cache: true
         working-directory: js
 
-    # Instal & run tasks
+    # Install & run tasks
     - name: Install Node.js dependencies
       run: pnpm install --frozen-lockfile
       working-directory: js
